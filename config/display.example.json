@@ -1,0 +1,54 @@
+{
+  "timezone": "Asia/Shanghai",
+  "startup": {
+    "mode": "auto",
+    "fallbackModule": "weather.auto"
+  },
+  "modules": {
+    "weather.auto": {
+      "enabled": true,
+      "slot": "page.full",
+      "options": {
+        "mode": "auto"
+      }
+    },
+    "weather.morning": {
+      "enabled": true,
+      "slot": "page.full",
+      "options": {
+        "mode": "morning"
+      }
+    },
+    "weather.evening": {
+      "enabled": true,
+      "slot": "page.full",
+      "options": {
+        "mode": "evening"
+      }
+    },
+    "system.wifiBadge": {
+      "enabled": true,
+      "slot": "corner.bottomRight",
+      "options": {
+        "mode": "auto"
+      }
+    }
+  },
+  "overlays": ["system.wifiBadge"],
+  "schedule": [
+    {
+      "id": "morning-weather",
+      "module": "weather.morning",
+      "time": "06:00",
+      "days": ["*"],
+      "enabled": true
+    },
+    {
+      "id": "evening-weather",
+      "module": "weather.evening",
+      "time": "20:00",
+      "days": ["*"],
+      "enabled": true
+    }
+  ]
+}

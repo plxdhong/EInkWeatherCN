@@ -1,0 +1,25 @@
+{
+  "name": "bunceink",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "render:mock": "bun run src/cli/render-mock.ts",
+    "render:mock:device": "bash scripts/p2_remote_show_mock.sh",
+    "render:weather": "bun run src/cli/render-weather.ts",
+    "render:weather:live": "bun run src/cli/render-weather.ts --source live",
+    "render:weather:morning": "bun run src/cli/render-weather.ts --source live --mode morning",
+    "render:weather:evening": "bun run src/cli/render-weather.ts --source live --mode evening",
+    "render:weather:device": "bash scripts/p3_remote_show_weather.sh",
+    "render:display": "bun run src/cli/render-display.ts",
+    "render:display:mock": "bun run src/cli/render-display.ts --source mock --module auto",
+    "render:display:live": "bun run src/cli/render-display.ts --source live --module auto",
+    "systemd:generate": "bun run src/cli/generate-systemd.ts",
+    "deploy:rpi": "bash scripts/deploy_to_rpi.sh",
+    "healthcheck:rpi": "bash scripts/healthcheck_rpi.sh"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}

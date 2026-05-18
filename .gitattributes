@@ -1,0 +1,11 @@
+* text=auto eol=lf
+
+*.raw binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ttc binary
+*.otf binary
+*.ttf binary
+*.pem text eol=lf

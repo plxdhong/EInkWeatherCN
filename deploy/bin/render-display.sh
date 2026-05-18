@@ -11,6 +11,10 @@ if [ -f "${HOME}/.config/bunceink/weather.env" ]; then
   set +a
 fi
 
+if [ "${BUNCEINK_RUNTIME_PROXY:-0}" != "1" ]; then
+  unset HTTP_PROXY HTTPS_PROXY ALL_PROXY http_proxy https_proxy all_proxy NO_PROXY no_proxy
+fi
+
 export BUN_INSTALL="${BUN_INSTALL:-${HOME}/.bun}"
 export PATH="${BUN_INSTALL}/bin:${PATH}"
 

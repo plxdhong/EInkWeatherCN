@@ -24,6 +24,7 @@ After=network-online.target
 [Service]
 Type=oneshot
 EnvironmentFile=%h/.config/bunceink/weather.env
+UnsetEnvironment=HTTP_PROXY HTTPS_PROXY ALL_PROXY http_proxy https_proxy all_proxy NO_PROXY no_proxy
 ExecStart=/opt/bunceink/deploy/bin/render-display.sh ${item.module}
 TimeoutStartSec=360
 `;

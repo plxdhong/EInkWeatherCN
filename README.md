@@ -1,5 +1,7 @@
 # BunCEInk 电子墨水显示系统
 
+<img width="1600" height="960" alt="墨水屏插图" src="https://github.com/user-attachments/assets/51f84dfc-0e70-42ef-a251-82bb36f76705" />
+
 BunCEInk 是运行在 Raspberry Pi Zero 2 W + Waveshare 7.3inch e-Paper HAT (E) 上的模块化电子墨水显示系统。
 
 当前已验收能力：
